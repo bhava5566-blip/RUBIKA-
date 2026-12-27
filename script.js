@@ -1,4 +1,5 @@
 
+
 const chat = document.getElementById("chat");
 const input = document.getElementById("message");
 
